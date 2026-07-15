@@ -12,6 +12,6 @@ This folder contains practice problems focused on algorithmic thinking.
 
 ## Files
 
-- average.py
-- passed_students.py
-- remove_duplicates.py
+- filter_passed_students.py
+- marks_statistics.py
+- remove_duplicates

@@ -12,6 +12,6 @@ Practice exercises involving Python dictionaries.
 
 ## Files
 
-- occurrences.py
-- most_common.py
-- transactions.py
+- word_frequency.py
+- most_common_element.py
+- transaction_summary.py
